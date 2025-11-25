@@ -39,6 +39,7 @@ export const MealPlanForm = ({ onGenerate, isLoading }: MealPlanFormProps) => {
   });
 
   const [errors, setErrors] = useState<Partial<FormData>>({});
+  const lettersPattern = /^[A-Za-z\s]+$/;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -67,6 +68,21 @@ export const MealPlanForm = ({ onGenerate, isLoading }: MealPlanFormProps) => {
     if (!formData.food_preference.trim()) {
       newErrors.food_preference = "Food preference is required";
     }
+    // Validate that specific text fields contain only letters and spaces
+    const textFields: Array<keyof FormData> = [
+      "name",
+      "food_preference",
+      "health_condition",
+      "allergies",
+    ];
+
+    textFields.forEach((field) => {
+      const value = formData[field]?.trim() || "";
+      // Only validate when there is a value (health_condition and allergies are optional)
+      if (value && !lettersPattern.test(value)) {
+        newErrors[field] = "Only letters and spaces are allowed";
+      }
+    });
     
     setErrors(newErrors);
     
@@ -79,6 +95,18 @@ export const MealPlanForm = ({ onGenerate, isLoading }: MealPlanFormProps) => {
   };
 
   const handleInputChange = (field: keyof FormData, value: string) => {
+    // For name, food_preference, allergies, and health_condition, strip any non-letter/space characters
+    const sanitizeFields = [
+      "name",
+      "food_preference",
+      "health_condition",
+      "allergies",
+    ];
+
+    if (sanitizeFields.includes(field)) {
+      value = value.replace(/[^A-Za-z\s]/g, "");
+    }
+
     setFormData((prev) => ({ ...prev, [field]: value }));
     // Clear error when user starts typing
     if (errors[field]) {

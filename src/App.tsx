@@ -6,7 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import Index from "./pages/Index";
 import MealPlanner from "./pages/MealPlanner";
-import Profile from "./pages/Profile";
+import Profile from "./pages/profile";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
