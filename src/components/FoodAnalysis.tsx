@@ -23,6 +23,18 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
   const [loading, setLoading] = useState(false);
   const { toast } = useToast();
   const navigate = useNavigate();
+  const lettersPattern = /^[A-Za-z\s]+$/;
+
+  const handleInputChange = (field: "foodName" | "healthCondition", value: string) => {
+    // Strip any non-letter/space characters
+    const sanitizedValue = value.replace(/[^A-Za-z\s]/g, "");
+    
+    if (field === "foodName") {
+      setFoodName(sanitizedValue);
+    } else {
+      setHealthCondition(sanitizedValue);
+    }
+  };
 
   const handleSubmit = async () => {
     // Validate inputs - at least one of food name or image is required
@@ -173,7 +185,7 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
                               id="food-name"
                               placeholder="e.g., Apple, Chicken Breast, Broccoli"
                               value={foodName}
-                              onChange={(e) => setFoodName(e.target.value)}
+                              onChange={(e) => handleInputChange("foodName", e.target.value)}
                               className="text-base h-12 border-slate-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 text-slate-700 placeholder:text-slate-400"
                             />
                             <p className="text-sm text-slate-500">
@@ -200,7 +212,7 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
                               id="health-condition"
                               placeholder="e.g., diabetic, hypertensive, pregnant"
                               value={healthCondition}
-                              onChange={(e) => setHealthCondition(e.target.value)}
+                              onChange={(e) => handleInputChange("healthCondition", e.target.value)}
                               className="text-base h-12 border-slate-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 text-slate-700 placeholder:text-slate-400"
                             />
                             <p className="text-sm text-slate-500">
