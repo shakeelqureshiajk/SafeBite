@@ -241,14 +241,14 @@ VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 The application uses n8n workflows for AI processing:
 
 #### **Food Analysis Webhook**
-- **URL**: `https://n8n-vps.techbize.com/webhook/food-analysis`
+- **URL**: `https://yourn8nserver.com/webhook/food-analysis`
 - **Method**: POST
 - **Content-Type**: multipart/form-data
 - **Required Fields**: At least one of `food_name` or `food_image`
 - **Optional Fields**: `health_condition`
 
 #### **Meal Planning Webhook**
-- **URL**: `https://n8n-vps.techbize.com/webhook/meal-plan-generator`
+- **URL**: `https://yourn8nserver.com/webhook/meal-plan-generator`
 - **Method**: POST
 - **Content-Type**: application/json
 - **Required Fields**:Form fields for personalized planning

@@ -122,7 +122,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 ### Step 1: Access n8n Instance
 
 1. **Navigate to n8n**
-   - Go to `https://n8n-vps.techbize.com`
+   - Go to `https://yourn8nserver.com`
    - Login with provided credentials
 
 2. **Verify Workflows**
@@ -132,7 +132,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 
 ### Step 2: Food Analysis Webhook
 
-**Endpoint**: `https://n8n-vps.techbize.com/webhook/food-analysis`
+**Endpoint**: `https://yourn8nserver.com/webhook/food-analysis`
 
 **Required Configuration**:
 ```json
@@ -175,7 +175,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 
 ### Step 3: Meal Planning Webhook
 
-**Endpoint**: `https://n8n-vps.techbize.com/webhook/meal-plan-generator`
+**Endpoint**: `https://yourn8nserver.com/webhook/meal-plan-generator`
 
 **Required Configuration**:
 ```json
@@ -238,14 +238,14 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 
 1. **Test Food Analysis Webhook**
    ```bash
-   curl -X POST https://n8n-vps.techbize.com/webhook/food-analysis \
+   curl -X POST https://yourn8nserver.com/webhook/food-analysis \
      -F "food_name=Apple" \
      -F "health_condition=diabetes"
    ```
 
 2. **Test Meal Planning Webhook**
    ```bash
-   curl -X POST https://n8n-vps.techbize.com/webhook/meal-plan-generator \
+   curl -X POST https://yourn8nserver.com/webhook/meal-plan-generator \
      -H "Content-Type: application/json" \
      -d '{
        "name": "Test User",
@@ -483,7 +483,7 @@ npm run preview
 #### **Food Analysis API**
 ```bash
 # Test with curl
-curl -X POST https://n8n-vps.techbize.com/webhook/food-analysis \
+curl -X POST https://yourn8nserver.com/webhook/food-analysis \
   -F "food_name=Apple" \
   -F "health_condition=diabetes"
 ```
@@ -491,7 +491,7 @@ curl -X POST https://n8n-vps.techbize.com/webhook/food-analysis \
 #### **Meal Planning API**
 ```bash
 # Test with curl
-curl -X POST https://n8n-vps.techbize.com/webhook/meal-plan-generator \
+curl -X POST https://yourn8nserver.com/webhook/meal-plan-generator \
   -H "Content-Type: application/json" \
   -d '{
     "name": "Test User",
@@ -636,11 +636,11 @@ curl -H "apikey: YOUR_ANON_KEY" \
 **Debug Steps**:
 ```bash
 # Test food analysis webhook
-curl -X POST https://n8n-vps.techbize.com/webhook/food-analysis \
+curl -X POST https://yourn8nserver.com/webhook/food-analysis \
   -F "food_name=Apple"
 
 # Test meal planning webhook
-curl -X POST https://n8n-vps.techbize.com/webhook/meal-plan-generator \
+curl -X POST https://yourn8nserver.com/webhook/meal-plan-generator \
   -H "Content-Type: application/json" \
   -d '{"name":"Test","age":"30","gender":"male","height":"175","weight":"70","goal":"Weight Loss","food_preference":"Vegetarian","meals_per_day":"3"}'
 ```

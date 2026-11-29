@@ -70,7 +70,7 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
       }
 
       // Call n8n webhook
-      const webhookUrl = "https://n8n-vps.techbize.com/webhook/food-analysis";
+      const webhookUrl = "https://yourn8nserver.com/webhook/food-analysis";
 
       const webhookResponse = await fetch(webhookUrl, {
         method: "POST",
