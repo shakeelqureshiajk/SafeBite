@@ -70,7 +70,9 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
       }
 
       // Call n8n webhook
-      const webhookUrl = "https://yourn8nserver.com/webhook/food-analysis";
+      const webhookUrl =
+        import.meta.env.VITE_N8N_FOOD_ANALYSIS_WEBHOOK_URL ||
+        "https://yourn8nserver.com/webhook/food-analysis";
 
       const webhookResponse = await fetch(webhookUrl, {
         method: "POST",
@@ -162,7 +164,7 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
                     <div className="space-y-8">
                       <div className="text-center space-y-6">
                         <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-br from-blue-500 to-blue-600 shadow-md mb-4">
-                          <span className="text-4xl">🔍</span>
+                          <Camera className="h-9 w-9 text-white" />
                         </div>
                         <div className="space-y-3">
                           <h2 className="text-4xl sm:text-5xl font-bold text-slate-800">
@@ -178,7 +180,6 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
                         <Card className="p-6 shadow-md hover:shadow-lg transition-all border-slate-200/50 hover:border-blue-300/50 bg-gradient-to-br from-slate-50 to-white">
                           <div className="space-y-4">
                             <Label htmlFor="food-name" className="text-lg font-semibold flex items-center gap-3 text-slate-700">
-                              <span className="text-2xl">🍽️</span>
                               Food Name
                             </Label>
                             <Input
@@ -205,7 +206,6 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
                         <Card className="p-6 shadow-md hover:shadow-lg transition-all border-slate-200/50 hover:border-blue-300/50 bg-gradient-to-br from-slate-50 to-white">
                           <div className="space-y-4">
                             <Label htmlFor="health-condition" className="text-lg font-semibold flex items-center gap-3 text-slate-700">
-                              <span className="text-2xl">❤️</span>
                               Health Condition
                             </Label>
                             <Input
@@ -234,7 +234,6 @@ export const FoodAnalysis = ({ user, onNavigateToAuth, onShowResults }: FoodAnal
                             </>
                           ) : (
                             <>
-                              <span className="mr-2 text-xl">🔍</span>
                               Analyze Food
                             </>
                           )}

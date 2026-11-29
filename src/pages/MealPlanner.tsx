@@ -42,7 +42,10 @@ const MealPlanner = () => {
     setUserName(formData.name);
 
     try {
-      const response = await fetch("https://yourn8nserver.com/webhook/meal-plan-generator", {
+      const webhookUrl =
+        import.meta.env.VITE_N8N_MEAL_PLAN_WEBHOOK_URL ||
+        "https://yourn8nserver.com/webhook/meal-plan-generator";
+      const response = await fetch(webhookUrl, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

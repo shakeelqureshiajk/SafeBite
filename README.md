@@ -1,19 +1,19 @@
 # SafeBite - Food Nutrition Analysis and Personalized Meal Planning Application
 
-## 🌟 Overview
+## Overview
 
 SafeBite is a comprehensive nutrition analysis and meal planning application that combines AI-powered food analysis with personalized meal planning capabilities. The application helps users make informed food choices and create customized meal plans based on their health goals, dietary preferences, and lifestyle.
 
-## ✨ Key Features
+## Key Features
 
-### 🔍 **Food Analysis**
+### **Food Analysis**
 - **Smart Nutrition Analysis**: Get detailed nutritional information for any food item
 - **Image Recognition**: Upload food images for instant analysis
 - **Health-Condition Aware**: Personalized recommendations based on health conditions
 - **Alternative Suggestions**: Discover healthier food alternatives
 - **Real-time Analysis**: Instant results with comprehensive nutritional breakdown
 
-### 🍽️ **Meal Planning**
+### **Meal Planning**
 - **Personalized 7-Day Meal Plans**: Customized based on your goals and preferences
 - **Goal-Oriented Planning**: Support for weight loss, muscle gain, maintenance, and more
 - **Dietary Preferences**: Accommodates vegetarian, vegan, halal, dairy-free, and other preferences
@@ -21,20 +21,20 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 - **PDF Export**: Download your meal plans as PDF documents
 - **Shopping List Generation**: Automatic shopping lists for your meal plans
 
-### 🔐 **User Authentication**
+### **User Authentication**
 - **Secure Authentication**: Email/password authentication via Supabase
 - **User Profiles**: Manage personal information and preferences
 - **Session Management**: Persistent login sessions
 - **Profile Management**: Update personal details and health information
 
-### 📱 **Modern UI/UX**
+### **Modern UI/UX**
 - **Responsive Design**: Works seamlessly on desktop, tablet, and mobile
 - **Dark/Light Theme**: Adaptive theming with system preferences
 - **Accessibility**: WCAG compliant design
 - **Smooth Animations**: Polished user experience with smooth transitions
 - **Intuitive Navigation**: Easy-to-use interface with clear navigation
 
-## 🏗️ Architecture
+## Architecture
 
 ### **Frontend Stack**
 - **React 18.3.1** - Modern React with hooks and functional components
@@ -56,7 +56,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 - **PostCSS** - CSS processing
 - **Autoprefixer** - CSS vendor prefixing
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - **Node.js** (v16 or higher) 
@@ -94,7 +94,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 
    The application will be available at local host with port
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 safebite/
@@ -143,7 +143,7 @@ safebite/
 └── vite.config.ts                # Vite configuration
 ```
 
-## 🎯 Core Features Deep Dive
+## Core Features Deep Dive
 
 ### 1. **Food Analysis System**
 
@@ -206,7 +206,7 @@ safebite/
 - **Dietary Preferences**: Food preferences and restrictions
 - **Goal Tracking**: Health and fitness goals
 
-## 🔧 Configuration
+## Configuration
 
 ### **Environment Variables**
 
@@ -253,7 +253,7 @@ The application uses n8n workflows for AI processing:
 - **Content-Type**: application/json
 - **Required Fields**:Form fields for personalized planning
 
-## 📱 Usage Guide
+## Usage Guide
 
 ### **Getting Started**
 
@@ -314,7 +314,7 @@ The application uses n8n workflows for AI processing:
    - Generate shopping lists
    - Regenerate with different preferences
 
-## 🛠️ Development
+## Development
 
 ### **Available Scripts**
 
@@ -355,7 +355,7 @@ bun preview          # Preview production build
    - Local state with useState/useReducer
    - Context for global state when needed
 
-## 🚀 Deployment
+## Deployment
 
 ### **Build for Production**
 
@@ -399,15 +399,15 @@ VITE_SUPABASE_ANON_KEY=your_production_supabase_anon_key
 
 ### **Deployment Checklist**
 
-- ✅ Environment variables configured
-- ✅ Supabase project set up
-- ✅ n8n workflows accessible
-- ✅ CORS settings configured
-- ✅ SSL certificate installed
-- ✅ Custom domain configured (optional)
-- ✅ Analytics tracking (optional)
+- [x] Environment variables configured
+- [x] Supabase project set up
+- [x] n8n workflows accessible
+- [x] CORS settings configured
+- [x] SSL certificate installed
+- [ ] Custom domain configured (optional)
+- [ ] Analytics tracking (optional)
 
-## 🧪 Testing
+## Testing
 
 ### **Manual Testing**
 
@@ -485,7 +485,7 @@ VITE_SUPABASE_ANON_KEY=your_production_supabase_anon_key
    - Verify error handling
    - Check user feedback
 
-## 🔒 Security Considerations
+## Security Considerations
 
 ### **Data Protection**
 - **No Sensitive Data Storage**: Health information not stored permanently
@@ -505,7 +505,7 @@ VITE_SUPABASE_ANON_KEY=your_production_supabase_anon_key
 - **Input Sanitization**: All user inputs sanitized
 - **Error Handling**: No sensitive information in error messages
 
-## 🤝 Contributing
+## Contributing
 
 ### **How to Contribute**
 
@@ -559,7 +559,7 @@ When reporting issues, please include:
 - **Screenshots**: Visual evidence if applicable
 
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Supabase** - Authentication and backend services
 - **n8n** - Workflow automation and AI processing
@@ -569,7 +569,7 @@ When reporting issues, please include:
 - **Vite Team** - Fast build tool
 - **TypeScript Team** - Type-safe JavaScript
 
-## 📞 Support
+## Support
 
 ### **Getting Help**
 
@@ -600,7 +600,7 @@ When reporting issues, please include:
 - Verify build output
 - Test locally first
 
-## 🔮 Future Roadmap
+## Future Roadmap
 
 ### **Planned Features**
 - **Nutrition History**: Track food analysis history
@@ -623,6 +623,6 @@ When reporting issues, please include:
 ---
 
 <div align="center">
-  <p>Made with ❤️ by the SafeBite Team</p>
+  <p>Made by the SafeBite Team</p>
   <p>© 2025 SafeBite. All rights reserved.</p>
 </div>

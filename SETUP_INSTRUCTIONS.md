@@ -1,6 +1,6 @@
 # SafeBite - Complete Setup Instructions
 
-## 📋 Table of Contents
+## Table of Contents
 1. [Overview](#overview)
 2. [Prerequisites](#prerequisites)
 3. [Supabase Setup](#supabase-setup)
@@ -14,7 +14,7 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 SafeBite is a comprehensive nutrition analysis and meal planning application that combines:
 - **AI-powered food analysis** via n8n workflows
@@ -23,7 +23,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 - **Modern React frontend** with TypeScript and Tailwind CSS
 
 
-## 🔧 Prerequisites
+## Prerequisites
 
 ### Required Software
 - **Node.js** (v16 or higher) - [Download](https://nodejs.org/)
@@ -43,7 +43,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 
 ---
 
-## 🗄️ Supabase Setup
+## Supabase Setup
 
 ### Step 1: Create Supabase Project
 
@@ -117,7 +117,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 
 ---
 
-## ⚙️ n8n Workflow Configuration
+## n8n Workflow Configuration
 
 ### Step 1: Access n8n Instance
 
@@ -261,7 +261,7 @@ SafeBite is a comprehensive nutrition analysis and meal planning application tha
 
 ---
 
-## 💻 Frontend Setup
+## Frontend Setup
 
 ### Step 1: Clone Repository
 
@@ -315,7 +315,7 @@ npm --version
 
 ---
 
-## 🔐 Environment Configuration
+## Environment Configuration
 
 ### Step 1: Create Environment File
 
@@ -361,7 +361,7 @@ npm run dev
 
 ---
 
-## 🚀 Development Workflow
+## Development Workflow
 
 ### Step 1: Start Development Server
 
@@ -429,7 +429,7 @@ npm run preview
 
 ---
 
-## 🧪 Testing Guide
+## Testing Guide
 
 ### Step 1: Manual Testing Checklist
 
@@ -507,7 +507,7 @@ curl -X POST https://yourn8nserver.com/webhook/meal-plan-generator \
 
 ---
 
-## 🚀 Deployment
+## Deployment
 
 ### Step 1: Build for Production
 
@@ -597,7 +597,7 @@ ls -la dist/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Common Issues and Solutions
 
@@ -755,7 +755,7 @@ console.log('Meal plan data:', mealPlan);
 
 ---
 
-## 📞 Support and Resources
+## Support and Resources
 
 ### Getting Help
 
@@ -798,7 +798,7 @@ console.log('Meal plan data:', mealPlan);
 
 ---
 
-## ✅ Final Checklist
+## Final Checklist
 
 ### Pre-Deployment Checklist
 - [ ] All environment variables configured
@@ -825,6 +825,6 @@ console.log('Meal plan data:', mealPlan);
 ---
 
 <div align="center">
-  <p><strong>🎉 Congratulations! You've successfully set up SafeBite!</strong></p>
+  <p><strong>Congratulations! You've successfully set up SafeBite!</strong></p>
   <p>Your nutrition analysis and meal planning application is ready to help users make healthier food choices.</p>
 </div>
